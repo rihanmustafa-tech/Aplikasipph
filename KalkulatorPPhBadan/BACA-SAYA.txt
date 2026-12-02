@@ -1,0 +1,14 @@
+KALKULATOR PPh BADAN - PROYEK ANDROID
+
+1. Pasang Android Studio (gratis): https://developer.android.com/studio
+2. Ekstrak zip ini, lalu di Android Studio pilih File > Open > folder KalkulatorPPhBadan.
+3. Tunggu proses "Gradle sync" selesai (perlu internet, pertama kali beberapa menit).
+4. Menu Build > Build App Bundle(s) / APK(s) > Build APK(s).
+5. Klik "locate" pada notifikasi. File APK ada di:
+   app/build/outputs/apk/debug/app-debug.apk
+6. Kirim APK ke HP (WhatsApp/Drive/kabel), buka, izinkan "Instal dari sumber tidak dikenal".
+
+Untuk Play Store: Build > Generate Signed App Bundle / APK (buat keystore, simpan baik-baik).
+
+Mengubah aplikasi: edit app/src/main/assets/index.html lalu build ulang.
+Aplikasi berjalan offline; data tersimpan di HP.
